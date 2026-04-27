@@ -1,4 +1,4 @@
-# RAG Smart Assistant - AI PDF Question Answering
+# Enterprise RAG Engine - AI PDF Question Answering
 
 [![Python](https://img.shields.io/badge/Python-3.12-blue.svg)](https://www.python.org/)
 [![FastAPI](https://img.shields.io/badge/FastAPI-0.104-green.svg)](https://fastapi.tiangolo.com/)
